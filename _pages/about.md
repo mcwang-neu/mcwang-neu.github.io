@@ -35,5 +35,5 @@ Reviewer for Conferences including BIBE2026.
 
 Subreviewer for Journals including *TKDD*. 
 
-Sub reviewer for conferemce APWeb2025, BIBM2026, BigData2026 and DASFAA2027.  
+Subreviewer for conferemce APWeb2025, BIBM2026, BigData2026 and DASFAA2027.  
 
